@@ -2,8 +2,8 @@
  "repo": "HireAgent",
  "manifest": "pyproject.toml（含 1 组 extras）",
  "manifest_path": "pyproject.toml",
- "date": "2027-01-01",
- "generated_at": "2027-01-01T08:47:25Z",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T08:12:39Z",
  "packages_total": 7,
  "audit_ok": true,
  "findings": [
@@ -32,15 +32,6 @@
  "unknown": [],
  "drift": [],
  "history": [
-  {
-   "date": "2026-10-03",
-   "packages": 7,
-   "affected": 0,
-   "high": 0,
-   "drift": 0,
-   "finding_ids": [],
-   "audit_ok": true
-  },
   {
    "date": "2026-10-04",
    "packages": 7,
@@ -1039,6 +1030,18 @@
   },
   {
    "date": "2027-01-01",
+   "packages": 7,
+   "affected": 1,
+   "high": 0,
+   "drift": 0,
+   "finding_ids": [
+    "fastmcp::GHSA-7xgj-8392-5q4r",
+    "fastmcp::GHSA-vqqp-x5qm-5qp4"
+   ],
+   "audit_ok": true
+  },
+  {
+   "date": "2027-01-02",
    "packages": 7,
    "affected": 1,
    "high": 0,
